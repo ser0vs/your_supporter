@@ -1,0 +1,123 @@
+:root {
+  --primary-color: #ff9a9e;
+  --secondary-color: #fad0c4;
+  --text-color: #2d3436;
+  --bg-color: #fffaf0;
+  --accent-color: #6c5ce7;
+  --shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+header h1 {
+  font-size: clamp(2rem, 10vw, 3.5rem);
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.2;
+  padding: 0.2em 0;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #636e72;
+  margin-bottom: 3rem;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.support-btn {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: white;
+  color: var(--text-color);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.support-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  border-color: var(--primary-color);
+}
+
+.support-btn:active {
+  transform: translateY(-2px);
+}
+
+.message-container {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  margin-top: 2rem;
+  border-left: 8px solid var(--primary-color);
+}
+
+.support-message {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  margin: 0;
+  color: #2d3436;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  margin-top: auto;
+  padding-top: 4rem;
+  color: #b2bec3;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .support-btn {
+    width: 100%;
+  }
+}
